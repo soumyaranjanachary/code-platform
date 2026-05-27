@@ -1,0 +1,22 @@
+.metadata/
+
+# Frontend
+Frontend_/node_modules/
+Frontend_/dist/
+Frontend_/.env
+Frontend_/.env.*
+
+# Backend
+Backend_/target/
+Backend_/.m2repo/
+Backend_/*.log
+Backend_/*.out.log
+Backend_/*.err.log
+Backend_/.env
+Backend_/.env.*
+*.class
+*.jar
+
+# OS / editor
+.DS_Store
+Thumbs.db

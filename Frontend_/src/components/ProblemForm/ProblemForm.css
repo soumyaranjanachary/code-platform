@@ -1,0 +1,145 @@
+.problem-form-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.problem-form-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  gap: 24px;
+}
+
+.problem-form-main-column,
+.problem-form-side-column {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.problem-form-card {
+  padding: 24px;
+}
+
+.problem-form-fields,
+.problem-form-section-body {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.problem-form-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.problem-form-add-button {
+  min-height: 40px;
+}
+
+.problem-form-test-case {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px;
+}
+
+.problem-form-test-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.problem-form-icon-button,
+.problem-form-editable-delete {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted);
+  border: 1px solid var(--border);
+  background: var(--surface-soft);
+  border-radius: 18px;
+}
+
+.problem-form-icon-button {
+  padding: 8px;
+  border-radius: 9999px;
+}
+
+.problem-form-icon-button:hover,
+.problem-form-editable-delete:hover {
+  background: var(--danger-soft);
+  color: #dc2626;
+}
+
+.problem-form-short-textarea {
+  min-height: 90px;
+}
+
+.problem-form-code-textarea {
+  min-height: 220px;
+  font-family: Consolas, "Courier New", monospace;
+}
+
+.problem-form-checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.875rem;
+}
+
+.problem-form-side-text {
+  margin-top: 8px;
+  font-size: 0.875rem;
+}
+
+.problem-form-tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.problem-form-tag {
+  cursor: pointer;
+  border: 1px solid var(--border);
+  border-radius: 9999px;
+  padding: 10px 16px;
+  background: var(--surface-soft);
+  font-size: 0.875rem;
+  font-weight: 600;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.problem-form-tag.selected {
+  border-color: transparent;
+  background: var(--accent);
+  color: white;
+}
+
+.problem-form-hidden-input {
+  display: none;
+}
+
+.problem-form-editable-row {
+  display: flex;
+  gap: 12px;
+}
+
+.problem-form-editable-delete {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+}
+
+.problem-form-actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.problem-form-submit {
+  padding-inline: 24px;
+}

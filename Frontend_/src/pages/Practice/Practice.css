@@ -1,0 +1,103 @@
+.practice-page {
+  display: flex;
+  flex-direction: column;
+}
+
+.practice-workspace {
+  height: calc(100vh - 170px);
+  min-height: 620px;
+  overflow: hidden;
+}
+
+.practice-workspace-layout {
+  display: flex;
+  height: 100%;
+}
+
+.practice-editor-pane,
+.practice-side-pane {
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+}
+
+.practice-pane-header,
+.practice-side-header,
+.practice-output-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border);
+}
+
+.practice-language-select {
+  width: auto;
+  min-width: 120px;
+}
+
+.practice-editor-body {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.practice-divider-vertical {
+  width: 4px;
+  cursor: col-resize;
+}
+
+.practice-divider-horizontal {
+  height: 4px;
+  cursor: row-resize;
+}
+
+.practice-side-actions {
+  display: flex;
+  justify-content: flex-start;
+  padding: 16px 20px 0;
+}
+
+.practice-side-top,
+.practice-output-pane {
+  display: flex;
+  min-height: 0;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.practice-side-top {
+  border-bottom: 1px solid var(--border);
+}
+
+.practice-side-header {
+  justify-content: flex-start;
+}
+
+.practice-side-icon {
+  display: flex;
+  width: 40px;
+  height: 40px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 16px;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.practice-textarea {
+  flex: 1;
+  resize: none;
+  padding: 16px 20px;
+  background: transparent;
+  outline: none;
+}
+
+.practice-output-text {
+  flex: 1;
+  overflow: auto;
+  padding: 16px 20px;
+  font-size: 0.875rem;
+  white-space: pre-wrap;
+}

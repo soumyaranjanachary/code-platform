@@ -1,0 +1,179 @@
+.admin-dashboard-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.admin-dashboard-filters {
+  padding: 20px;
+}
+
+.admin-dashboard-filter-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.admin-dashboard-filter-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 200px;
+  gap: 12px;
+  flex: 1 1 auto;
+}
+
+.admin-dashboard-add-button {
+  flex-shrink: 0;
+}
+
+.admin-dashboard-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 0 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface-strong);
+}
+
+/* make input same style as problems-search-input */
+.admin-dashboard-search input {
+  flex: 1 1 auto;
+  width: auto;
+  min-height: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  border-radius: 0;
+  color: var(--text);
+  outline: none;
+}
+
+.admin-dashboard-search input:focus {
+  box-shadow: none;
+  outline: none;
+}
+
+.admin-dashboard-search input::placeholder {
+  color: var(--muted);
+}
+
+/* optional search icon */
+.admin-dashboard-search svg {
+  color: var(--muted);
+  flex-shrink: 0;
+}
+
+.admin-dashboard-search:focus-within {
+  border-color: rgba(56, 189, 248, 0.65);
+  box-shadow: 0 0 0 4px rgba(56, 189, 248, 0.12);
+}
+
+.admin-dashboard-search-icon {
+  display: inline-flex;
+  color: var(--muted);
+}
+
+.admin-dashboard-search-input {
+  min-height: unset;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.admin-dashboard-search-input:focus {
+  box-shadow: none;
+}
+
+.admin-dashboard-table {
+  overflow: hidden;
+}
+
+.admin-dashboard-table-header,
+.admin-dashboard-row {
+  display: grid;
+  grid-template-columns: 1.4fr 180px 180px;
+  align-items: center;
+}
+
+.admin-dashboard-table-header {
+  padding: 16px 24px;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface-soft);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.admin-dashboard-actions-title {
+  text-align: center;
+}
+
+.admin-dashboard-empty {
+  padding: 32px;
+  text-align: center;
+}
+
+.admin-dashboard-row {
+  padding: 16px 24px;
+  border-bottom: 1px solid var(--border);
+  transition: background 0.2s ease;
+}
+
+.admin-dashboard-row:hover {
+  background: var(--accent-soft);
+}
+
+.admin-dashboard-problem-title {
+  font-weight: 600;
+}
+
+.admin-dashboard-problem-tags {
+  margin-top: 4px;
+  font-size: 0.875rem;
+}
+
+.admin-dashboard-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0 14px;
+  min-height: 34px;
+  border-radius: 9999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.admin-dashboard-pill-easy {
+  background: var(--success-soft);
+  color: #16a34a;
+}
+
+.admin-dashboard-pill-medium {
+  background: var(--warning-soft);
+  color: #d97706;
+}
+
+.admin-dashboard-pill-hard {
+  background: var(--danger-soft);
+  color: #dc2626;
+}
+
+.admin-dashboard-row-actions {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.admin-dashboard-action-button {
+  min-height: 40px;
+  padding-inline: 16px;
+}
+
+@media (max-width: 960px) {
+  .admin-dashboard-filter-bar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

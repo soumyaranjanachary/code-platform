@@ -1,0 +1,90 @@
+.contest-detail-page {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.contest-detail-hero {
+  display: grid;
+  grid-template-columns: 1.35fr 0.9fr;
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.contest-detail-title {
+  margin-top: 0.8rem;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 900;
+}
+
+.contest-detail-text {
+  margin-top: 0.85rem;
+  max-width: 720px;
+  line-height: 1.8;
+}
+
+.contest-detail-hero-side {
+  display: grid;
+  gap: 1rem;
+}
+
+.contest-detail-meta {
+  padding: 1rem 1.1rem;
+  line-height: 1.9;
+}
+
+.contest-detail-problems {
+  padding: 1.5rem;
+}
+
+.contest-detail-problem-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.contest-detail-problem-list {
+  display: grid;
+  gap: 0.9rem;
+  margin-top: 1.2rem;
+}
+
+.contest-detail-problem-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: center;
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: var(--surface-soft);
+}
+
+.contest-detail-problem-index {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--muted);
+}
+
+.contest-detail-problem-title {
+  margin-top: 0.3rem;
+  font-size: 1.05rem;
+  font-weight: 800;
+}
+
+.contest-detail-solved-button {
+  border-color: rgba(34, 197, 94, 0.28);
+  color: #22c55e;
+}
+
+@media (max-width: 900px) {
+  .contest-detail-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .contest-detail-problem-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

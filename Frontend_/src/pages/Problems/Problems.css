@@ -1,0 +1,153 @@
+.problems-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.problems-toolbar {
+  padding: 18px;
+}
+
+.problems-toolbar-row {
+  display: grid;
+  grid-template-columns: minmax(260px, 1.4fr) repeat(3, minmax(150px, 0.65fr)) auto;
+  gap: 12px;
+  align-items: center;
+}
+
+.problems-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 0 14px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: color-mix(in srgb, var(--surface-strong) 92%, transparent);
+}
+
+.problems-search:focus-within {
+  border-color: rgba(56, 189, 248, 0.65);
+  box-shadow: 0 0 0 4px rgba(56, 189, 248, 0.12);
+}
+
+.problems-search-icon {
+  display: inline-flex;
+  flex-shrink: 0;
+  color: var(--muted);
+}
+
+.problems-search-input {
+  flex: 1 1 auto;
+  width: auto;
+  min-height: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  border-radius: 0;
+  color: var(--text);
+  outline: none;
+}
+
+.problems-search-input:focus {
+  box-shadow: none;
+}
+
+.problems-search-input::placeholder {
+  color: var(--muted);
+}
+
+.problems-admin-button {
+  min-height: 46px;
+  padding-inline: 16px;
+}
+
+.problems-list-section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.problems-section-title {
+  font-size: 1.75rem;
+  font-weight: 900;
+  letter-spacing: -0.03em;
+}
+
+.problems-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.problems-card {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  overflow: hidden;
+  padding: 22px;
+  text-align: left;
+  transition: transform 0.2s ease;
+}
+
+.problems-card:hover {
+  transform: translateY(-4px);
+}
+
+.problems-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.problems-card-badges,
+.problems-tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.problems-card-title {
+  margin-top: 10px;
+  font-size: 2rem;
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  transition: color 0.2s ease;
+}
+
+.group:hover .problems-card-title {
+  color: var(--accent);
+}
+
+.problems-card-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 18px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  padding: 12px;
+  transition: transform 0.2s ease;
+}
+
+.group:hover .problems-card-arrow {
+  transform: translateX(4px);
+}
+
+.problems-pagination {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding-bottom: 8px;
+}
+
+@media (max-width: 1100px) {
+  .problems-toolbar-row,
+  .problems-grid {
+    grid-template-columns: 1fr;
+  }
+}

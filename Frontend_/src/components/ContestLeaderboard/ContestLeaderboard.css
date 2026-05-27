@@ -1,0 +1,35 @@
+.contest-leaderboard-card {
+  padding: 1.5rem;
+}
+
+.contest-leaderboard-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.contest-leaderboard-empty {
+  margin-top: 1rem;
+}
+
+.contest-leaderboard-table {
+  margin-top: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.contest-leaderboard-row {
+  display: grid;
+  grid-template-columns: 0.75fr 2fr 1fr 1fr;
+  gap: 1rem;
+  padding: 0.9rem 1rem;
+  border-top: 1px solid var(--border);
+}
+
+.contest-leaderboard-row-head {
+  border-top: none;
+  background: var(--surface-soft);
+  font-weight: 700;
+}
