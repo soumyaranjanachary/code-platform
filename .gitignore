@@ -9,6 +9,7 @@ Frontend_/.env.*
 # Backend
 Backend_/target/
 Backend_/.m2repo/
+Backend_/.sandbox-home/
 Backend_/*.log
 Backend_/*.out.log
 Backend_/*.err.log
